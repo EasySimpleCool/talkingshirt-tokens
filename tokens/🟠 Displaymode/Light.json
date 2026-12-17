@@ -1,7 +1,7 @@
 {
-  "modify": {
-    "displaymode": {
-      "color": {
+  "mod": {
+    "dsp": {
+      "clr": {
         "fg": {
           "$extensions": {
             "com.figma.scopes": [
@@ -10,7 +10,7 @@
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
-          "$value": "{input.color.black}"
+          "$value": "{inp.clr.black}"
         },
         "bg": {
           "$extensions": {
@@ -20,7 +20,7 @@
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
-          "$value": "{input.color.white}"
+          "$value": "{inp.clr.white}"
         },
         "success": {
           "$extensions": {
@@ -30,7 +30,7 @@
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
-          "$value": "{input.color.green}"
+          "$value": "{inp.clr.green}"
         },
         "error": {
           "$extensions": {
@@ -40,7 +40,7 @@
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
-          "$value": "{input.color.red}"
+          "$value": "{inp.clr.red}"
         }
       }
     }

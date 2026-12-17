@@ -8,31 +8,31 @@
     "$figmaCollectionId": "VariableCollectionId:443:2",
     "$figmaModeId": "443:0",
     "$figmaVariableReferences": {
-      "input.color.black": "15b659974d77b1d512752c542cae97aec0eca6e0",
-      "input.color.white": "c44939cc00e08994dc4aea7e942a63581f9486bb",
-      "input.color.grey": "0516eb08a7e7234b26c2ea2fcf79318646741898",
-      "input.color.grey-2": "84b870a8c09b2109edce8557a2fb33cc16fe31d3",
-      "input.color.grey-3": "d07924ad5ef8391b780d96e9ad6acccc4ffad8fb",
-      "input.color.green": "4279b6f59655b9c4a621c8b8bff4eec68fd52219",
-      "input.color.green-2": "80ba9b41bcd5e09faee98f594aaa89fa87d78deb",
-      "input.color.red": "bc2e15a728927361523c8ee8f4200ac3d9cfb808",
-      "input.color.red-2": "f41f6dd8235b220fe410790174fd2aca0c64c4e2",
-      "input.color.yellow": "366ffef142a15e5a6d6f1dfb2e488141f5d9320d",
-      "input.color.yellow-2": "a2f99840f8fb0dfea986a83426e4556935b73a01",
-      "input.color.yellow-2-copy": "027506194ae9f4a49ea0a7cffb6ec6eb497b9e6a",
-      "input.font-family.inter": "cce2611bb658e3e21a59b7b5a6e21963c5be8d1d",
-      "input.font-weight.bold": "061164fe95e8aa722f74675d471ab2e342497176",
-      "input.font-weight.medium": "225f07707cfb8946dd038a6ef251fecbe200c478",
-      "input.number.0": "734a26a63a75ab6e67ca52070d58d89045ef1968",
-      "input.number.1": "220a1ac84b7642b570e8659f3c5358d32e707380",
-      "input.number.4": "3c22c5bfc09ca32ef0f40b541e801999415df57a",
-      "input.number.8": "4ed179492777ea2bd44fa787e676fc6cbf7629ca",
-      "input.number.12": "b5795e87cbac3c009bcd449acdabff7be5c27981",
-      "input.number.16": "9d4b8b5ea9e2c6b79de2782654d37523a73af82b",
-      "input.number.24": "a881bd51464225022c1e45a10c73254ecd1bf143",
-      "input.number.40": "d8cf192567fa9168509094277bcb5d9f4c000203",
-      "input.number.80": "9b040688acf60daed1dad57302804016fcceb754",
-      "input.number.160": "11a5cc87abb9664130326a7dc8a698f2cda0badf"
+      "inp.clr.black": "e047b153c26d64c570618e7ef480ccf6e779299b",
+      "inp.clr.white": "d35673bc5aa384c8413d51d796ba95e30228951e",
+      "inp.clr.grey": "d594bd6491096a7093d3577e7ce6fc9a588f8e2c",
+      "inp.clr.grey-2": "28ff80bb4d432382d57d5ad928aea0048d663ade",
+      "inp.clr.grey-3": "f5db162ada1db9876adcdc185c4de13280d991f4",
+      "inp.clr.green": "d5e3c12cf6dd7239c86eee0058f5f8ae63e0d953",
+      "inp.clr.green-2": "5d0a6f0489b83bec1adc496b2a9ee8c3ffef1849",
+      "inp.clr.red": "8c80d067751979d02328df681b19a7d0234b526e",
+      "inp.clr.red-2": "89c72afadf62c96a3d0aeb18ad164a1353a67880",
+      "inp.clr.yellow": "c20b9b4ebc0fba1eae88b1f23f447c6044d05a5a",
+      "inp.clr.yellow-2": "20421c0fe913a86c8e097cacf2b42968f8c3ca66",
+      "inp.clr.yellow-2-copy": "44cf9ee3a32cfb476e1ee6854334c10550fa9df0",
+      "inp.font-family.inter": "0d4b9199903ef7e3f2f50fed4f39530c10ac82db",
+      "inp.font-weight.bold": "4ab70d70064a3909a2a1df5568db73365684918f",
+      "inp.font-weight.medium": "70ed11be428d3191765834258694c7b698a3c5a5",
+      "inp.num.0": "6f7e649bd82c26d266bb74c6e6ae99e5409c1296",
+      "inp.num.1": "991a9fd664eefd574b77e0de297b28d9f1f8217b",
+      "inp.num.4": "2079af2d70615e1cb38dd8acbdf9376ddd23a352",
+      "inp.num.8": "28d7a8a1df61448d9030554dd697159e53d1c8fd",
+      "inp.num.12": "fb2e6289308774000e84499264f02287db1bc67d",
+      "inp.num.16": "4a524c0568521253e8ade5b3347a421a466e454a",
+      "inp.num.24": "e8d67e2cb99b7be6d5de18474784c6b5bd4a2e17",
+      "inp.num.40": "d76a5df842927c30f8cefea38e1258a219b75393",
+      "inp.num.80": "7355afc6f3f195d0857c2f249310634ac08ed482",
+      "inp.num.160": "13328dde0492ff19c4e2dac8b44a16f62f2217cd"
     },
     "group": "🔵 Input"
   },
@@ -46,10 +46,10 @@
     "$figmaCollectionId": "VariableCollectionId:443:3",
     "$figmaModeId": "443:1",
     "$figmaVariableReferences": {
-      "modify.screen.number.common.main-body": "b227e016ef99d02073b0f2867f34e2a8b62a798c",
-      "modify.screen.number.number.16-24": "51b1fdf752d60ce7bbc9dba64f1461e675fbf446",
-      "modify.screen.number.number.24-40": "58981585d6b3c79286e36b5e73627e3c30db4fa1",
-      "modify.screen.number.number.40-80": "fbc3c3fe7c744f8e226f3c3286eca024a1aa7abf"
+      "mod.scr.num.com.main-body": "ce4eca2189f06b28aaf9b6492469ed72277ef32b",
+      "mod.scr.num.num.16-24": "c94d3e7eeb9854114e945688b0c36dc5c212cf75",
+      "mod.scr.num.num.24-40": "c87281aaf7ca142e11d127b2be24d100a63bc51f",
+      "mod.scr.num.num.40-80": "a0d8ac84b1b8a0ce3edd5c47dc864c3359570a05"
     },
     "$figmaStyleReferences": {},
     "group": "🟠 Screen"
@@ -64,10 +64,10 @@
     "$figmaCollectionId": "VariableCollectionId:443:3",
     "$figmaModeId": "443:2",
     "$figmaVariableReferences": {
-      "modify.screen.number.common.main-body": "b227e016ef99d02073b0f2867f34e2a8b62a798c",
-      "modify.screen.number.number.16-24": "51b1fdf752d60ce7bbc9dba64f1461e675fbf446",
-      "modify.screen.number.number.24-40": "58981585d6b3c79286e36b5e73627e3c30db4fa1",
-      "modify.screen.number.number.40-80": "fbc3c3fe7c744f8e226f3c3286eca024a1aa7abf"
+      "mod.scr.num.com.main-body": "ce4eca2189f06b28aaf9b6492469ed72277ef32b",
+      "mod.scr.num.num.16-24": "c94d3e7eeb9854114e945688b0c36dc5c212cf75",
+      "mod.scr.num.num.24-40": "c87281aaf7ca142e11d127b2be24d100a63bc51f",
+      "mod.scr.num.num.40-80": "a0d8ac84b1b8a0ce3edd5c47dc864c3359570a05"
     },
     "group": "🟠 Screen"
   },
@@ -76,10 +76,10 @@
     "name": "Light",
     "$figmaStyleReferences": {},
     "$figmaVariableReferences": {
-      "modify.displaymode.color.fg": "2f2eaff9ea21613feb95314c746f59fbfda95170",
-      "modify.displaymode.color.bg": "27ea42eb74641123acf96f789cca2c5561635def",
-      "modify.displaymode.color.success": "ed4d0637a2c1d1ed6ddb4f254f899333bb39b59d",
-      "modify.displaymode.color.error": "8af4e85ce5276b0660fe63a429f4d6122b24f408"
+      "mod.dsp.clr.fg": "13afabc0a338fdf12b21a80f2acbb3274d8a03b9",
+      "mod.dsp.clr.bg": "db6bbe217d0d11a46af146acc6d2a323de95d261",
+      "mod.dsp.clr.success": "a190a241c0f74559f05d387bd5bf69ba97dfe6d7",
+      "mod.dsp.clr.error": "ff032d531bfe32944a7f9d43b6729c6f06aabb71"
     },
     "$figmaCollectionId": "VariableCollectionId:1021:27",
     "$figmaModeId": "1037:0",
@@ -96,18 +96,17 @@
     "name": "Dark",
     "$figmaStyleReferences": {},
     "$figmaVariableReferences": {
-      "modify.displaymode.color.fg": "2f2eaff9ea21613feb95314c746f59fbfda95170",
-      "modify.displaymode.color.bg": "27ea42eb74641123acf96f789cca2c5561635def",
-      "modify.displaymode.color.success": "ed4d0637a2c1d1ed6ddb4f254f899333bb39b59d",
-      "modify.displaymode.color.error": "8af4e85ce5276b0660fe63a429f4d6122b24f408"
+      "mod.dsp.clr.fg": "13afabc0a338fdf12b21a80f2acbb3274d8a03b9",
+      "mod.dsp.clr.bg": "db6bbe217d0d11a46af146acc6d2a323de95d261",
+      "mod.dsp.clr.success": "a190a241c0f74559f05d387bd5bf69ba97dfe6d7",
+      "mod.dsp.clr.error": "ff032d531bfe32944a7f9d43b6729c6f06aabb71"
     },
     "$figmaCollectionId": "VariableCollectionId:1021:27",
     "$figmaModeId": "1037:1",
     "selectedTokenSets": {
       "🔵 Input": "source",
       "🟠 Screen/Mobile": "source",
-      "🟠 Screen/Desktop": "source",
-      "🟠 Displaymode/Dark": "enabled"
+      "🟠 Screen/Desktop": "source"
     },
     "group": "🟠 Displaymode"
   },
@@ -119,33 +118,34 @@
       "🔵 Input": "source",
       "🟠 Screen/Mobile": "source",
       "🟠 Screen/Desktop": "source",
-      "🟠 Displaymode/Light": "source",
-      "🟠 Displaymode/Dark": "source"
+      "🟠 Displaymode/Light": "source"
     },
     "$figmaCollectionId": "VariableCollectionId:443:4",
     "$figmaModeId": "443:3",
     "$figmaVariableReferences": {
-      "output.color.def.fg": "f4f349e9d51cd2e59e26b3c324bf712407d7c456",
-      "output.color.def.fg-alt": "4d11415c75ec3dcfaf6a68c7bccb45e6c090ba2d",
-      "output.color.def.bg": "58cf28f70d00e0140837fb6296c48299d4126d6a",
-      "output.color.def.bg-alt": "4548a9fec1399f3f377967ae841c7aaa6526667c",
-      "output.color.def.faint": "4e6047d8c11ef29cc6019d8e9a0dfe69bc460076",
-      "output.color.def.accent": "f64cdd0c1923b2c9d7316e23663a6cc1629c848c",
-      "output.color.def.on-accent": "89b2f36cbaa907a1e19ccc120a226097e2510eda",
-      "output.color.sys.success-accent": "388e49f2b842e5d4066e56d14ff3d993df420313",
-      "output.color.sys.error-accent": "c96295b8d5beda49537ca7b13c2103d906d32de2",
-      "output.number.fluid.sm": "dcedfd035c039d3474711c79e573788398088f5d",
-      "output.number.fluid.md": "522464d1ec076c217b47d97318bc29d401be3474",
-      "output.number.fluid.lg": "79ed431ece6db601a5637c456803c895a9ae905c",
-      "output.number.static.24": "f5a788a5b0a55e9bf538ab77a16b876378f0d95f",
-      "output.number.static.40": "bfaeb675887e00dff74f72811dc41cf01d14e24f",
-      "output.number.static.80": "d0a42a1036ee10dc6eb4cd470428c25b250442ea"
+      "out.clr.def.fg": "b27127287215b2e465277585a3d76b1192e73e0a",
+      "out.clr.def.fg-alt": "1d431f3f1508c31ad6313f1048a6f973ff947fa6",
+      "out.clr.def.bg": "1f9bd58c5fca025bd0ffd7086ed0f82c9bd5306f",
+      "out.clr.def.bg-alt": "3b1a65181c92b8d7b9167623fbd3d15a0ce73a14",
+      "out.clr.def.faint": "78d29d82d8bfdb12d99fa2e7fa0e9e4e4461446d",
+      "out.clr.def.accent": "bf87354d7f49a3038c589e606bed3262e9efad51",
+      "out.clr.def.on-accent": "3c9eb1bd9a5c0a6bacdb2793b044c462179d5263",
+      "out.clr.sys.success-accent": "1da21a3bf5280fcd2ca84fd0ef2294f4a58b015e",
+      "out.clr.sys.error-accent": "6fafa7d7c0e71ddb2597b4ef3644b64a4264cee0",
+      "out.number.fluid.sm": "8f4d2d88fdbc0ad3fea8a5d6f4bd252b91544731",
+      "out.number.fluid.md": "e9a9969a49627aef9d95b199ab48d968cd55b560",
+      "out.number.fluid.lg": "8bce64156d3f8395a7b1940acaf73cbbbed2afad",
+      "out.number.static.24": "8edb8bdd7bc723f3b229e64e0133a08b61a2f653",
+      "out.number.static.40": "6aebdeec69e275f7260c31bfc2224585ee6bb9f4",
+      "out.number.static.80": "9d552f4fbc91391ff581b1539fdb630315890c28"
     },
     "$figmaStyleReferences": {
       "text.medium": "S:08afe6f27d01352a3d1ff8040072c0c56bb85182,",
       "text.small": "S:9584faf7bc47e6373d9cb91797afa0c3025838bf,",
       "output.text.medium": "S:993332845c125975470e4ef4869177a38968a5d6,",
-      "output.text.small": "S:0562bab54b33778a3bc2abe213f5e56b65ea95dd,"
+      "output.text.small": "S:0562bab54b33778a3bc2abe213f5e56b65ea95dd,",
+      "out.text.medium": "S:2ac519b8da5cf2ccac2828920048ae69a0eb5df1,",
+      "out.text.small": "S:246076f26db95ab8232397cd7198f586c2b099a3,"
     },
     "group": "🟢 Output"
   },
@@ -162,8 +162,7 @@
       "🟣 Comps/Section": "enabled",
       "🟣 Comps/Stack": "enabled",
       "🟣 Comps/Post": "enabled",
-      "🟠 Displaymode/Light": "source",
-      "🟠 Displaymode/Dark": "source"
+      "🟠 Displaymode/Light": "source"
     },
     "$figmaCollectionId": "VariableCollectionId:443:5",
     "$figmaModeId": "443:4",

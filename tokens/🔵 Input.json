@@ -1,6 +1,6 @@
 {
-  "input": {
-    "color": {
+  "inp": {
+    "clr": {
       "black": {
         "$extensions": {
           "com.figma.hiddenFromPublishing": false,
@@ -136,7 +136,7 @@
         "$value": "100%"
       }
     },
-    "number": {
+    "num": {
       "0": {
         "$extensions": {
           "com.figma.hiddenFromPublishing": false,
