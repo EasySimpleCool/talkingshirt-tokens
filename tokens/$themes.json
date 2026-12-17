@@ -92,25 +92,6 @@
     "group": "🟠 Displaymode"
   },
   {
-    "id": "44b2089a08e9fd0c818d9986546713310f110fe5",
-    "name": "Dark",
-    "$figmaStyleReferences": {},
-    "$figmaVariableReferences": {
-      "mod.dsp.clr.fg": "13afabc0a338fdf12b21a80f2acbb3274d8a03b9",
-      "mod.dsp.clr.bg": "db6bbe217d0d11a46af146acc6d2a323de95d261",
-      "mod.dsp.clr.success": "a190a241c0f74559f05d387bd5bf69ba97dfe6d7",
-      "mod.dsp.clr.error": "ff032d531bfe32944a7f9d43b6729c6f06aabb71"
-    },
-    "$figmaCollectionId": "VariableCollectionId:1021:27",
-    "$figmaModeId": "1037:1",
-    "selectedTokenSets": {
-      "🔵 Input": "source",
-      "🟠 Screen/Mobile": "source",
-      "🟠 Screen/Desktop": "source"
-    },
-    "group": "🟠 Displaymode"
-  },
-  {
     "id": "theme-output",
     "name": "Value",
     "selectedTokenSets": {
