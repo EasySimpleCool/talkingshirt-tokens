@@ -47,19 +47,3 @@
   --modify-displaymode-color-success: var(--input-color-green);
   --modify-displaymode-color-error: var(--input-color-red);
 }
-
-/* Displaymode → Dark */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --modify-displaymode-color-fg: var(--input-color-white);
-    --modify-displaymode-color-bg: var(--input-color-black);
-    --modify-displaymode-color-success: var(--input-color-green);
-    --modify-displaymode-color-error: var(--input-color-red);
-  }
-}
-:root[data-displaymode="dark"] {
-  --modify-displaymode-color-fg: var(--input-color-white);
-  --modify-displaymode-color-bg: var(--input-color-black);
-  --modify-displaymode-color-success: var(--input-color-green);
-  --modify-displaymode-color-error: var(--input-color-red);
-}
