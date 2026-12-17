@@ -1,7 +1,7 @@
 {
-  "out": {
-    "clr": {
-      "def": {
+  "output": {
+    "color": {
+      "default": {
         "fg": {
           "$extensions": {
             "com.figma.scopes": [
@@ -11,7 +11,7 @@
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
-          "$value": "{mod.dsp.clr.fg}"
+          "$value": "{modify.displaymode.color.fg}"
         },
         "fg-alt": {
           "$extensions": {
@@ -29,7 +29,7 @@
             }
           },
           "$type": "color",
-          "$value": "{mod.dsp.clr.fg}"
+          "$value": "{modify.displaymode.color.fg}"
         },
         "bg": {
           "$extensions": {
@@ -39,7 +39,7 @@
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
-          "$value": "{mod.dsp.clr.bg}"
+          "$value": "{modify.displaymode.color.bg}"
         },
         "bg-alt": {
           "$extensions": {
@@ -56,7 +56,7 @@
             }
           },
           "$type": "color",
-          "$value": "{mod.dsp.clr.bg}"
+          "$value": "{modify.displaymode.color.bg}"
         },
         "faint": {
           "$extensions": {
@@ -75,18 +75,18 @@
             }
           },
           "$type": "color",
-          "$value": "{mod.dsp.clr.fg}"
+          "$value": "{modify.displaymode.color.fg}"
         },
         "accent": {
           "$type": "color",
-          "$value": "{mod.dsp.clr.fg}"
+          "$value": "{modify.displaymode.color.fg}"
         },
         "on-accent": {
           "$type": "color",
-          "$value": "{mod.dsp.clr.bg}"
+          "$value": "{modify.displaymode.color.bg}"
         }
       },
-      "sys": {
+      "system": {
         "success-accent": {
           "$extensions": {
             "com.figma.scopes": [
@@ -96,7 +96,7 @@
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
-          "$value": "{mod.dsp.clr.success}"
+          "$value": "{modify.displaymode.color.success}"
         },
         "error-accent": {
           "$extensions": {
@@ -107,7 +107,7 @@
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
-          "$value": "{mod.dsp.clr.error}"
+          "$value": "{modify.displaymode.color.error}"
         }
       }
     },
@@ -125,11 +125,11 @@
         },
         "$type": "typography",
         "$value": {
-          "fontFamily": "{inp.font-family.inter}",
-          "fontWeight": "{inp.font-weight.bold}",
-          "fontSize": "{inp.num.24}",
-          "lineHeight": "{inp.line-height.normal}",
-          "letterSpacing": "{inp.num.0}"
+          "fontFamily": "{input.font-family.inter}",
+          "fontWeight": "{input.font-weight.bold}",
+          "fontSize": "{input.number.24}",
+          "lineHeight": "{input.line-height.normal}",
+          "letterSpacing": "{input.number.0}"
         }
       },
       "small": {
@@ -145,11 +145,11 @@
         },
         "$type": "typography",
         "$value": {
-          "fontFamily": "{inp.font-family.inter}",
-          "fontWeight": "{inp.font-weight.medium}",
-          "fontSize": "{inp.num.12}",
-          "lineHeight": "{inp.line-height.normal}",
-          "letterSpacing": "{inp.num.0}"
+          "fontFamily": "{input.font-family.inter}",
+          "fontWeight": "{input.font-weight.medium}",
+          "fontSize": "{input.number.12}",
+          "lineHeight": "{input.line-height.normal}",
+          "letterSpacing": "{input.number.0}"
         }
       }
     },
@@ -157,29 +157,29 @@
       "fluid": {
         "sm": {
           "$type": "number",
-          "$value": "{mod.scr.num.num.16-24}"
+          "$value": "{modify.screen.number.number.16-24}"
         },
         "md": {
           "$type": "number",
-          "$value": "{mod.scr.num.num.24-40}"
+          "$value": "{modify.screen.number.number.24-40}"
         },
         "lg": {
           "$type": "number",
-          "$value": "{mod.scr.num.num.40-80}"
+          "$value": "{modify.screen.number.number.40-80}"
         }
       },
       "static": {
         "24": {
           "$type": "number",
-          "$value": "{inp.num.24}"
+          "$value": "{input.number.24}"
         },
         "40": {
           "$type": "number",
-          "$value": "{inp.num.40}"
+          "$value": "{input.number.40}"
         },
         "80": {
           "$type": "number",
-          "$value": "{inp.num.80}"
+          "$value": "{input.number.80}"
         }
       }
     }

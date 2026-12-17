@@ -1,25 +1,25 @@
 {
-  "mod": {
-    "scr": {
-      "num": {
-        "com": {
+  "modify": {
+    "screen": {
+      "number": {
+        "common": {
           "main-body": {
             "$extensions": {
               "com.figma.hiddenFromPublishing": false,
               "com.figma.scopes": []
             },
             "$type": "number",
-            "$value": "800"
+            "$value": 800
           }
         },
-        "num": {
+        "number": {
           "16-24": {
             "$extensions": {
               "com.figma.hiddenFromPublishing": false,
               "com.figma.scopes": []
             },
             "$type": "number",
-            "$value": "{inp.num.24}"
+            "$value": "{input.number.24}"
           },
           "24-40": {
             "$extensions": {
@@ -27,7 +27,7 @@
               "com.figma.scopes": []
             },
             "$type": "number",
-            "$value": "{inp.num.40}"
+            "$value": "{input.number.40}"
           },
           "40-80": {
             "$extensions": {
@@ -35,7 +35,7 @@
               "com.figma.scopes": []
             },
             "$type": "number",
-            "$value": "{inp.num.80}"
+            "$value": "{input.number.80}"
           }
         }
       }
