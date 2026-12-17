@@ -13,12 +13,12 @@
   --output-text-medium-font-family: var(--input-font-family-inter);
   --output-text-medium-font-weight: var(--input-font-weight-bold);
   --output-text-medium-font-size: var(--input-number-24);
-  --output-text-medium-line-height: var(--input-line-height-normal);
+  --output-text-medium-line-height: var(--input-line-height-130);
   --output-text-medium-letter-spacing: var(--input-number-0);
   --output-text-small-font-family: var(--input-font-family-inter);
   --output-text-small-font-weight: var(--input-font-weight-medium);
   --output-text-small-font-size: var(--input-number-12);
-  --output-text-small-line-height: var(--input-line-height-normal);
+  --output-text-small-line-height: var(--input-line-height-100);
   --output-text-small-letter-spacing: var(--input-number-0);
   --output-number-fluid-sm: var(--modify-screen-number-number-16-24);
   --output-number-fluid-md: var(--modify-screen-number-number-24-40);

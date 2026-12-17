@@ -18,7 +18,8 @@
   --input-font-family-inter: Inter;
   --input-font-weight-bold: 700;
   --input-font-weight-medium: 500;
-  --input-line-height-normal: 100%;
+  --input-line-height-100: 1;
+  --input-line-height-130: 1.3;
   --input-number-0: 0px;
   --input-number-1: 1px;
   --input-number-4: 4px;
