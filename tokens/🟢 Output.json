@@ -128,7 +128,7 @@
           "fontFamily": "{input.font-family.inter}",
           "fontWeight": "{input.font-weight.bold}",
           "fontSize": "{input.number.24}",
-          "lineHeight": "{input.line-height.normal}",
+          "lineHeight": "{input.line-height.130}",
           "letterSpacing": "{input.number.0}"
         }
       },
@@ -148,7 +148,7 @@
           "fontFamily": "{input.font-family.inter}",
           "fontWeight": "{input.font-weight.medium}",
           "fontSize": "{input.number.12}",
-          "lineHeight": "{input.line-height.normal}",
+          "lineHeight": "{input.line-height.100}",
           "letterSpacing": "{input.number.0}"
         }
       }

@@ -9,7 +9,7 @@
               "com.figma.scopes": []
             },
             "$type": "number",
-            "$value": 800
+            "$value": "800"
           }
         },
         "number": {

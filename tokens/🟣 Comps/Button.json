@@ -78,7 +78,7 @@
           "com.figma.hiddenFromPublishing": false
         },
         "$type": "number",
-        "$value": 56
+        "$value": "56"
       }
     }
   }

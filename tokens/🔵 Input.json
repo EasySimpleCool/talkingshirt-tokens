@@ -127,13 +127,21 @@
       }
     },
     "line-height": {
-      "normal": {
+      "100": {
         "$extensions": {
           "com.figma.hiddenFromPublishing": false,
           "com.figma.scopes": []
         },
-        "$type": "dimension",
+        "$type": "lineHeights",
         "$value": "100%"
+      },
+      "130": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.scopes": []
+        },
+        "$type": "lineHeights",
+        "$value": "130%"
       }
     },
     "number": {
