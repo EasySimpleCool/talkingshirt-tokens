@@ -4,9 +4,6 @@
       "color": {
         "fg": {
           "$extensions": {
-            "com.figma.scopes": [
-              "ALL_SCOPES"
-            ],
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
@@ -14,9 +11,6 @@
         },
         "bg": {
           "$extensions": {
-            "com.figma.scopes": [
-              "ALL_SCOPES"
-            ],
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
@@ -24,9 +18,6 @@
         },
         "success": {
           "$extensions": {
-            "com.figma.scopes": [
-              "ALL_SCOPES"
-            ],
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",
@@ -34,9 +25,6 @@
         },
         "error": {
           "$extensions": {
-            "com.figma.scopes": [
-              "ALL_SCOPES"
-            ],
             "com.figma.hiddenFromPublishing": false
           },
           "$type": "color",

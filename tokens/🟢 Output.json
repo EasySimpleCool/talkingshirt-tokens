@@ -182,6 +182,32 @@
           "$value": "{input.number.80}"
         }
       }
+    },
+    "motion": {
+      "duration": {
+        "fast": {
+          "$type": "transition",
+          "$value": "150ms"
+        },
+        "base": {
+          "$type": "transition",
+          "$value": "300ms"
+        },
+        "slow": {
+          "$type": "transition",
+          "$value": "600ms"
+        }
+      },
+      "easing": {
+        "ease-out": {
+          "$type": "transition",
+          "$value": "0.2, 0.8, 0.2, 1"
+        },
+        "linear": {
+          "$type": "transition",
+          "$value": "linear"
+        }
+      }
     }
   }
 }
