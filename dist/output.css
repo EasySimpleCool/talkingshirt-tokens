@@ -26,4 +26,9 @@
   --output-number-static-24: var(--input-number-24);
   --output-number-static-40: var(--input-number-40);
   --output-number-static-80: var(--input-number-80);
+  --output-motion-duration-fast: 150ms;
+  --output-motion-duration-base: 300ms;
+  --output-motion-duration-slow: 600ms;
+  --output-motion-easing-ease-out: 0.2, 0.8, 0.2, 1;
+  --output-motion-easing-linear: linear;
 }
