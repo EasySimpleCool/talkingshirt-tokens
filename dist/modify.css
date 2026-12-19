@@ -36,6 +36,7 @@
 @media (prefers-color-scheme: light) {
   :root {
     --modify-displaymode-color-fg: var(--input-color-black);
+    --modify-displaymode-color-black: var(--input-color-black-0);
     --modify-displaymode-color-bg: var(--input-color-white);
     --modify-displaymode-color-success: var(--input-color-green);
     --modify-displaymode-color-error: var(--input-color-red);
@@ -43,6 +44,7 @@
 }
 :root[data-displaymode="light"] {
   --modify-displaymode-color-fg: var(--input-color-black);
+  --modify-displaymode-color-black: var(--input-color-black-0);
   --modify-displaymode-color-bg: var(--input-color-white);
   --modify-displaymode-color-success: var(--input-color-green);
   --modify-displaymode-color-error: var(--input-color-red);
