@@ -32,7 +32,8 @@
       "input.number.24": "38219817cdd38ce7df05236b699fe16f84866a62",
       "input.number.40": "bf702c1a17a74877a0e1829e2ff8424e98362e09",
       "input.number.80": "844ea68876d2f7a77a62adb3844118a0f0261330",
-      "input.number.160": "548e502c8b79378afed450523c74dcd9181143eb"
+      "input.number.160": "548e502c8b79378afed450523c74dcd9181143eb",
+      "input.color.black-0": "ed97a75b421e7276387fe65161d424651c975264"
     },
     "group": "🔵 Input"
   },
@@ -79,7 +80,8 @@
       "modify.displaymode.color.fg": "40ef95e7ef4514943dc89922713643128e5febcb",
       "modify.displaymode.color.bg": "842f2ebae6bf2ff8e7d19d156648bf82467f78c8",
       "modify.displaymode.color.success": "eb3d9e2d3024ff84d9fee88b9e1694030825af17",
-      "modify.displaymode.color.error": "fb70df2d8a074b40f0a807e07fb52d97436bf166"
+      "modify.displaymode.color.error": "fb70df2d8a074b40f0a807e07fb52d97436bf166",
+      "modify.displaymode.color.black": "616c2cc1beff8868d99c5601c7a511975f359213"
     },
     "$figmaCollectionId": "VariableCollectionId:1021:27",
     "$figmaModeId": "1037:0",
@@ -118,7 +120,8 @@
       "output.number.fluid.lg": "59eb00a48ee30d07091c0e7ddab970da8f1ce930",
       "output.number.static.24": "071d28d4e0b6c7680ad4acdb306bdc43749a85bf",
       "output.number.static.40": "f2ffda46914f9ed00e6cddf6741aa37740d57a7e",
-      "output.number.static.80": "5ae3861670d3edf9c4d602300cd5923f785a6168"
+      "output.number.static.80": "5ae3861670d3edf9c4d602300cd5923f785a6168",
+      "output.color.default.black": "791e9fae81f87e038dbb204787637ebaa9ad3c33"
     },
     "$figmaStyleReferences": {
       "text.medium": "S:08afe6f27d01352a3d1ff8040072c0c56bb85182,",

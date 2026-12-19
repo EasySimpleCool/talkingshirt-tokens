@@ -1,6 +1,14 @@
 {
   "input": {
     "color": {
+      "black-0": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.scopes": []
+        },
+        "$type": "color",
+        "$value": "#000000"
+      },
       "black": {
         "$extensions": {
           "com.figma.hiddenFromPublishing": false,

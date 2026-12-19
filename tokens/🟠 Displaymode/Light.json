@@ -9,6 +9,13 @@
           "$type": "color",
           "$value": "{input.color.black}"
         },
+        "black": {
+          "$extensions": {
+            "com.figma.hiddenFromPublishing": false
+          },
+          "$type": "color",
+          "$value": "{input.color.black-0}"
+        },
         "bg": {
           "$extensions": {
             "com.figma.hiddenFromPublishing": false

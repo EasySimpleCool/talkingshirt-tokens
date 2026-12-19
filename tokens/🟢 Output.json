@@ -13,6 +13,13 @@
           "$type": "color",
           "$value": "{modify.displaymode.color.fg}"
         },
+        "black": {
+          "$extensions": {
+            "com.figma.hiddenFromPublishing": false
+          },
+          "$type": "color",
+          "$value": "{modify.displaymode.color.black}"
+        },
         "fg-alt": {
           "$extensions": {
             "com.figma.scopes": [
