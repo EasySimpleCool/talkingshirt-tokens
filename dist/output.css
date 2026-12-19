@@ -2,13 +2,14 @@
 
 :root {
   --output-color-default-fg: var(--modify-displaymode-color-fg);
-  --output-color-default-black: var(--modify-displaymode-color-black);
   --output-color-default-fg-alt: rgb(from var(--modify-displaymode-color-fg) r g b / 0.5);
   --output-color-default-bg: var(--modify-displaymode-color-bg);
   --output-color-default-bg-alt: rgb(from var(--modify-displaymode-color-bg) r g b / 0.5);
   --output-color-default-faint: rgb(from var(--modify-displaymode-color-fg) r g b / 0.1);
   --output-color-default-accent: var(--modify-displaymode-color-fg);
   --output-color-default-on-accent: var(--modify-displaymode-color-bg);
+  --output-color-tshirt-body: var(--modify-displaymode-color-black);
+  --output-color-tshirt-sheen: var(--modify-displaymode-color-bg);
   --output-color-system-success-accent: var(--modify-displaymode-color-success);
   --output-color-system-error-accent: var(--modify-displaymode-color-error);
   --output-text-medium-font-family: var(--input-font-family-inter);
