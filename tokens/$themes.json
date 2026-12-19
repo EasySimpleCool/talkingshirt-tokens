@@ -121,7 +121,8 @@
       "output.number.static.24": "071d28d4e0b6c7680ad4acdb306bdc43749a85bf",
       "output.number.static.40": "f2ffda46914f9ed00e6cddf6741aa37740d57a7e",
       "output.number.static.80": "5ae3861670d3edf9c4d602300cd5923f785a6168",
-      "output.color.default.black": "791e9fae81f87e038dbb204787637ebaa9ad3c33"
+      "output.color.tshirt.body": "791e9fae81f87e038dbb204787637ebaa9ad3c33",
+      "output.color.tshirt.sheen": "42e50a8ec2391245b32bb60544dcdddc7b235ca8"
     },
     "$figmaStyleReferences": {
       "text.medium": "S:08afe6f27d01352a3d1ff8040072c0c56bb85182,",

@@ -13,19 +13,8 @@
           "$type": "color",
           "$value": "{modify.displaymode.color.fg}"
         },
-        "black": {
-          "$extensions": {
-            "com.figma.hiddenFromPublishing": false
-          },
-          "$type": "color",
-          "$value": "{modify.displaymode.color.black}"
-        },
         "fg-alt": {
           "$extensions": {
-            "com.figma.scopes": [
-              "SHAPE_FILL",
-              "TEXT_FILL"
-            ],
             "com.figma.hiddenFromPublishing": false,
             "studio.tokens": {
               "modify": {
@@ -89,6 +78,22 @@
           "$value": "{modify.displaymode.color.fg}"
         },
         "on-accent": {
+          "$type": "color",
+          "$value": "{modify.displaymode.color.bg}"
+        }
+      },
+      "tshirt": {
+        "body": {
+          "$extensions": {
+            "com.figma.hiddenFromPublishing": false
+          },
+          "$type": "color",
+          "$value": "{modify.displaymode.color.black}"
+        },
+        "sheen": {
+          "$extensions": {
+            "com.figma.hiddenFromPublishing": false
+          },
           "$type": "color",
           "$value": "{modify.displaymode.color.bg}"
         }
